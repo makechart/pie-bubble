@@ -2,7 +2,7 @@ module.exports =
   pkg:
     name: 'pie-bubble', version: '0.0.1'
     # lite: 不帶 d3 的 base ( 見 @plotdb/chart utils )
-    extend: {name: "@makechart/base", path: "lite/index.html"}
+    extend: {name: "@makechart/base", version: "^0.2.2", path: "lite/index.html"}
     # 排版用 d3-force ( 依相依順序載入, 不需要 d3 core ) 與 d3-force-boundary
     dependencies: [
     * name: \d3-dispatch, version: "3.0.1", path: "dist/d3-dispatch.min.js", async: false
